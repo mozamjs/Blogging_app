@@ -3,6 +3,9 @@ import AuthLayout from "../components/ui/AuthLayout"
 import Input from "../components/ui/Input"
 import Button from "../components/ui/Button"
 
+
+import { supabase } from "../config/supabase"
+
 const Login = () => {
 
   const handleLogin = (e) => {
@@ -10,6 +13,9 @@ const Login = () => {
 
     alert("Login logic tomorrow with Supabase")
   }
+
+
+    console.log(supabase);
 
   return (
     <AuthLayout
